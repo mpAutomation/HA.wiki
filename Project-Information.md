@@ -12,14 +12,16 @@ UI Automation Framework:
 Selenium 2.53
 3 tier achitecture that focuses in the following:
 - Page Objects: that is having classes that are dedicated to the WebElements that are use for testing
-- Keywords: a lot of the actions and validations in an interface are repeated from test case to test case, via de use of keywords, the concept of reusage and minimizing maintenance is address. This is what I like calling the business logic layer, which takes care of utilizing the webElements in the Page Object in order to take actions in the interface. This layer can also aid in validation.
+- Keywords: a lot of the actions and validations in an interface are repeated from test case to test case, via de use of keywords, the concept of reusage and minimizing maintenance is addressed. This is what I like calling the business logic layer, which takes care of utilizing the webElements in the Page Object in order to take actions in the interface. This layer can also aid in validation.
 -Test Cases: for the most part test cases should be pretty flat, calling keywords with data. That is what they are the drivers of the keywords. With testNg the test cases can be data driven via the use of data providers.
 
 API Automation Framework:
 Jackson, Jersey
 This framework also focuses in a 3 tier architecture
-- No Page Objects, but Classes that are used for mapping JSON to Java Objects.
-Normally I also create the keywords and test cases layers as I do for the UI,
+- No Page Objects, but Classes that are used for mapping JSON to Java Objects. That is the main difference.
+Normally I also create the keywords and test cases layers as I do for the UI. Not seen in this project.
+When putting together API frameworks, I normally have generic libraries for the webrequests. The keywords do a post/put/delete type of action and then a get to verify that the action in deed took place, not only validating a 200 in the response.
+
 
 How does this look in the long run:
 - API and UI keywords created for projects that have both interfaces, would have same or similar method signatures. Users of the framework can use keywords from either the API package or the UI package depending of the objective of the test case.
