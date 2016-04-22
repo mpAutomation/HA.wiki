@@ -8,6 +8,9 @@ It is a Maven Project, why maven? because it is a repository that has a lot of l
 Testing Framwework: 
 TestNG http://testng.org/doc/index.html
 
+Test cases can be found in the following package:
+/onlineStore/src/test/java
+
 UI Automation Framework:
 Selenium 2.53
 3 tier achitecture that focuses in the following:
