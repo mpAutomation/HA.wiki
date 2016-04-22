@@ -25,7 +25,7 @@ When putting together API frameworks, I normally have generic libraries for the 
 
 How does this look in the long run:
 - API and UI keywords created for projects that have both interfaces, would have same or similar method signatures. Users of the framework can use keywords from either the API package or the UI package depending of the objective of the test case.
-- Parameters passed from Continuos Integration.
+- Parameters passed from Continuous Integration, like Jenkins
 - Results that are emailed to the team members 
 - Use of surefire reports, since it is a maven project
 
