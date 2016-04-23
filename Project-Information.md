@@ -14,9 +14,9 @@ Test cases can be found in the following package:
 UI Automation Framework:
 Selenium 2.53
 3 tier achitecture that focuses in the following:
-- Page Objects: that is having classes that are dedicated to the WebElements that are use for testing
-- Keywords: a lot of the actions and validations in an interface are repeated from test case to test case, via the use of keywords, the concept of reusage and minimizing maintenance is addressed. This is what I like calling the business logic layer, which takes care of utilizing the webElements in the Page Object in order to take actions in the interface. This layer can also aid in validation.
--Test Cases: for the most part test cases should be pretty flat, calling keywords with data. That is what they are the drivers of the keywords. With testNg the test cases can be data driven via the use of data providers.
+**- Page Objects:** that is having classes that are dedicated to the WebElements that are use for testing
+**- Keywords:** a lot of the actions and validations in an interface are repeated from test case to test case, via the use of keywords, the concept of reusage and minimizing maintenance is addressed. This is what I like calling the business logic layer, which takes care of utilizing the webElements in the Page Object in order to take actions in the interface. This layer can also aid in validation.
+**-Test Cases**: for the most part test cases should be pretty flat, calling keywords with data. That is what they are the drivers of the keywords. With testNg the test cases can be data driven via the use of data providers.
 
 API Automation Framework:
 Jackson, Jersey
