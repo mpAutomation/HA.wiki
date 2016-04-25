@@ -14,9 +14,8 @@ Test cases can be found in the following package:
 API Automation Framework:
 Jackson, Jersey
 - No Page Objects, but Classes that are used for mapping JSON to Java Objects. 
-Normally I also create a keywords and test cases layers as I do for the UI. Not seen in the scope of this project.
-When putting together API frameworks, I normally have generic libraries for the web requests. The keywords do a post/put/delete type of action and then a get request to verify that the action in deed took place, not only validating a 200 in the response.
-
+Normally I also create a keywords layer, not seen in the scope of this project and a test cases layer as I do for the UI Automation section. Read UI Automation section for further explanation on this approach.
+When putting together API frameworks, I normally have generic libraries for the web requests. The keywords do a post/put/delete type of action and then a get request to verify that the action in deed took place, not only validating a 2xx in the response.
 
 UI Automation Framework:
 Selenium 2.53
